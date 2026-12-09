@@ -59,4 +59,10 @@ public class CarController : ControllerBase
 
         return Ok("Car deleted successfully");
     }
+    [HttpPut]
+    public async Task<IActionResult> UpdateCarAsync(Car car)
+    {
+        await _repository.Update(car);
+        return Ok();
+    }
 }

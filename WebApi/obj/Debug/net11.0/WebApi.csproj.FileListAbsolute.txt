@@ -53,3 +53,4 @@ C:\Users\2026\Desktop\Car\WebApi\obj\Debug\net11.0\ref\WebApi.dll
 C:\Users\2026\Desktop\Car\WebApi\bin\Debug\net11.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\2026\Desktop\Car\WebApi\bin\Debug\net11.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\2026\Desktop\Car\WebApi\bin\Debug\net11.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\2026\Desktop\Car\WebApi\obj\Debug\net11.0\WebApi.sourcelink.json

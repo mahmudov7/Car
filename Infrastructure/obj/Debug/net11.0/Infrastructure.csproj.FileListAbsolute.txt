@@ -13,3 +13,4 @@ C:\Users\2026\Desktop\Car\Infrastructure\obj\Debug\net11.0\Infrastructure.dll
 C:\Users\2026\Desktop\Car\Infrastructure\obj\Debug\net11.0\refint\Infrastructure.dll
 C:\Users\2026\Desktop\Car\Infrastructure\obj\Debug\net11.0\Infrastructure.pdb
 C:\Users\2026\Desktop\Car\Infrastructure\obj\Debug\net11.0\ref\Infrastructure.dll
+C:\Users\2026\Desktop\Car\Infrastructure\obj\Debug\net11.0\Infrastructure.sourcelink.json
